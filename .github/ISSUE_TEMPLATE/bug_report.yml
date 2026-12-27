@@ -1,0 +1,62 @@
+name: Bug report
+about: Create a report to help us improve
+title: "[BUG]"
+labels: bug
+assignees: ''
+type: Bug
+
+body:
+- type: textarea
+  attributes:
+    label: Descripe more
+    description: "Tell more about the bug."
+    value: |
+      1.
+      2.
+      3.
+      ...
+    render: bash
+  validations:
+    required: true
+
+- type: textarea
+  id: repro
+  attributes:
+    label: Reproduction steps
+    description: "How do you trigger this bug? Please walk us through it step by step."
+    value: |
+      1.
+      2.
+      3.
+      ...
+    render: bash
+  validations:
+    required: true
+
+
+- type: upload
+  id: screenshots
+  attributes:
+    label: Upload screenshots or Workspace
+    description: If applicable, add screenshots or an example Workspace to help explain your problem.
+  validations:
+    required: false
+
+- type: textarea
+  id: ver
+  attributes:
+    label: Version
+    description: "What version do you use."
+    placeholder: "[eg. Mcreator 2026.3 and Plugin v1.0.0]"
+    render: bash
+  validations:
+    required: true
+
+- type: Additional
+  id: add
+  attributes:
+    label: More Information
+    description: "Add any other context about the problem here."
+    render: bash
+  validations:
+    required: false
