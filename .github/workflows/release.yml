@@ -23,4 +23,4 @@ jobs:
       - name: Upload ZIP to Release
         uses: softprops/action-gh-release@v2
         with:
-          files: ${{ github.event.repository.name }}-${{ github.ref_name }}.zip
+          files: generator-1.21.11.zip
