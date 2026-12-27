@@ -8,7 +8,7 @@
   "info": {
     "name": "Minecraft 1.21.11 Java Edition generator",
     "version": "1.0",
-    "description": "NeoForge 1.21.11, data pack and resource pack 26.1.x generators from the second 2026.3 snapshot, ported to the third snapshot (base types are declared in the element definitions, the types template variable holds element lists).",
-    "author": "SparkleArts (generator from MCreator)"
+    "description": "NeoForge 1.21.11 Generator based on the Mcreator Generator",
+    "author": "Milbe2686"
   }
 }
