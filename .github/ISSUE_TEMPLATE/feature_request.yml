@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea for this project
+title: ''
+labels: feature request
+type: Feature
+body:
+- type: textarea
+  attributes:
+    label: What is your Idea?
+    description: "Describe in detail the feature you would like to have."
+    placeholder: "I would love to ..."
+    render: bash
+  validations:
+    required: true
+- type: upload
+  id: screenshots
+  attributes:
+    label: Any screenshots?
+    description: You can add Screenshots to descripe it better.
+  validations:
+    required: false
