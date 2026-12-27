@@ -9,11 +9,7 @@ body:
   attributes:
     label: What happened?
     description: "Tell more about the bug."
-    value: |
-      1.
-      2.
-      3.
-      ...
+    placeholder: "I created ..."
     render: bash
   validations:
     required: true
@@ -45,7 +41,7 @@ body:
   id: ver
   attributes:
     label: Version
-    description: "What version do you use."
+    description: "What version do you use?"
     placeholder: "[eg. Mcreator 2026.3 and Plugin v1.0.0]"
     render: bash
   validations:
