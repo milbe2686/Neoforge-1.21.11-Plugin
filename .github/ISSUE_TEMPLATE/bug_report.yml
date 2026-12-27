@@ -1,6 +1,6 @@
 name: Bug report
-description: File a bug report.
-title: "[BUG]"
+description: Help us improving this by reporting bugs.
+title: "[BUG]:"
 labels: bug
 type: Bug
 
@@ -9,7 +9,7 @@ body:
   attributes:
     label: What happened?
     description: "Tell more about the bug."
-    placeholder: "I created ..."
+    placeholder: "I created ... and ... happend"
     render: bash
   validations:
     required: true
