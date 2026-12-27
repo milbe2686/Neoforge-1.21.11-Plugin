@@ -2,7 +2,6 @@ name: Bug report
 description: File a bug report.
 title: "[BUG]"
 labels: bug
-assignees: ''
 type: Bug
 
 body:
@@ -52,7 +51,7 @@ body:
   validations:
     required: true
 
-- type: Additional
+- type: textarea
   id: add
   attributes:
     label: More Information
