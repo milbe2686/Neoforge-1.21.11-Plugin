@@ -1,0 +1,26 @@
+name: Build and Attach Plugin ZIP
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build-plugin:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package MCreator Plugin ZIP
+        run: |
+          # Erstellt das ZIP mit dem Tag-Namen (z. B. mcreator-neoforge-plugin-v1.0.0.zip)
+          # Passe "neoforge-1.21.x" an den exakten Namen deines Generator-Ordners an!
+          zip -r "${{ github.event.repository.name }}-${{ github.ref_name }}.zip" plugin.json LICENSE neoforge-1.21.11/
+      - name: Upload ZIP to Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ github.event.repository.name }}-${{ github.ref_name }}.zip
