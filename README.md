@@ -15,7 +15,7 @@ An unofficial generator plugin for [MCreator](https://mcreator.net) that adds su
 
 ## 📥 Installation
 
-1. Download the latest `.zip` release from the **[Releases](https://github.com[DeinUsername]/[DeinRepo]/releases)** page. *(Do not download the source code archive directly unless you package it yourself.)*
+1. Download the latest `.zip` release from the **[Releases](https://github.com/milbe2686/Neoforge-1.21.11-Plugin/releases)** page. *(Do not download the source code archive directly unless you package it yourself.)*
 2. Open **MCreator**.
 3. Go to **File → Preferences → Manage Plugins** (or drag and drop the `.zip` file directly into the MCreator window).
 4. Click **Load Plugin** and select the downloaded `.zip` file.
