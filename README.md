@@ -1,7 +1,7 @@
 # Neoforge-1.21.11-Plugin
 This adds a Neoforge 1.21.11 Generator to Mcreator.
 
-An unofficial generator plugin for [MCreator](https://mcreator.net) that adds support for **Minecraft [1.21.11]** using **NeoForge [21.11.48]**.
+An unofficial generator plugin for [MCreator](https://mcreator.net) that adds support for **Minecraft [1.21.11]** using **NeoForge [21.11.48]**. It is based on the **[NeoForge 26.1.2 Generator (2026.3+)](https://mcreator.net/plugin/125375/neoforge-2612-generator)** Plugin by **[sparklearts](https://mcreator.net/user/387920/sparklearts)**
 
 ---
 
