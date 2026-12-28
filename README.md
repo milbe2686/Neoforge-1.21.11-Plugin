@@ -5,7 +5,7 @@ An unofficial generator plugin for [MCreator](https://mcreator.net) that adds su
 
 ---
 
-## 📋 Compatibility
+## Compatibility
 
 * **MCreator Version:** `[2026.3]`
 * **Minecraft Version:** `[1.21.11]`
@@ -13,7 +13,7 @@ An unofficial generator plugin for [MCreator](https://mcreator.net) that adds su
 
 ---
 
-## 📥 Installation
+## Installation
 
 1. Download the latest `.zip` release from the **[Releases](https://github.com/milbe2686/Neoforge-1.21.11-Plugin/releases)** page. *(Do not download the source code archive directly unless you package it yourself.)*
 2. Open **MCreator**.
@@ -24,20 +24,13 @@ An unofficial generator plugin for [MCreator](https://mcreator.net) that adds su
 
 ---
 
-## ✅ Feature & Porting Status
+## AI
 
-* [x] Workspace setup & Gradle build
-* [x] Blocks, Items & Creative Tabs
-* [x] Tools, Armor & Recipes
-* [x] Procedures & Global Triggers
-* [x] Entities & AI Tasks
-* [x] GUIs & Keybinds
-* [x] Dimensions & Biomes
-* [x] Custom Structures & Worldgen 
+AI was used during development to fix bugs, but it is well tested.
 
 ---
 
-## 🐛 Reporting Issues
+## Reporting Issues
 
 If you encounter a compilation error or bug:
 1. Check if the issue already exists in the **[Issues](https://github.com/milbe2686/Neoforge-1.21.11-Plugin/issues)** tab.
@@ -45,7 +38,7 @@ If you encounter a compilation error or bug:
 
 ---
 
-## 📜 Credits & License
+## Credits & License
 
 * Based on the official NeoForge generator developed by **[Pylo / MCreator](https://github.com)**.
 * Licensed under the **GNU General Public License v3.0 (GPL-3.0)** – see the [LICENSE](LICENSE) file for details.
