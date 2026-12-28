@@ -8,7 +8,8 @@
   "info": {
     "name": "Minecraft 1.21.11 Java Edition generator",
     "version": "1.0",
-    "description": "NeoForge 1.21.11 Generator based on the official Mcreator Generator",
-    "author": "Milbe2686"
+    "description": "This Plugin adds a NeoForge 1.21.11 Generator",
+    "author": "Milbe2686",
+    "credits": "Based on the 26.1.2 Generator (2026.3+) plugin by SparkleArts and the official MCreator NeoForge generator by Pylo."
   }
 }
