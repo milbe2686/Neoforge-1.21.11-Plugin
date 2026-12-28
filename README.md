@@ -40,5 +40,6 @@ If you encounter a compilation error or bug:
 
 ## Credits & License
 
+* Based on the **[NeoForge 26.1.2 Generator (2026.3+)](https://mcreator.net/plugin/125375/neoforge-2612-generator)** Plugin by **[sparklearts](https://mcreator.net/user/387920/sparklearts)**
 * Based on the official NeoForge generator developed by **[Pylo / MCreator](https://github.com)**.
 * Licensed under the **GNU General Public License v3.0 (GPL-3.0)** – see the [LICENSE](LICENSE) file for details.
